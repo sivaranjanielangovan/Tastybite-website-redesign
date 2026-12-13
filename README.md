@@ -73,10 +73,10 @@ This project demonstrates the process of website usability evaluation, UI redesi
 ## Project Screenshots
 
 ### Home Page
-![Home Page](./home.png)
+![Home Page](./Home.png)
 
 ### Menu Page
-![Menu Page](./menu.png)
+![Menu Page](./Menu.png)
 
 ### Explore Page
 ![Explore Page](./explore.png)
