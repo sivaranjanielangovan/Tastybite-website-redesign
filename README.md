@@ -70,6 +70,8 @@ Figma Link:https://www.figma.com/make/ySCgZ46WG8te1gg4YusFRu/TastyBite-Food-Orde
 Conclusion
 
 This project demonstrates the process of website usability evaluation, UI redesign, high-fidelity prototyping and responsive design using Figma.
+## Project Screenshots
+
 ### Home Page
 ![Home Page](screenshots/home.png)
 
