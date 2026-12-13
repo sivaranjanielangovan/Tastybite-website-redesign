@@ -54,6 +54,16 @@ Project Screenshots
 Screenshots will be added here.
 
 Project Design
+### 4. High-Fidelity Mockups
+- Home Page
+- Menu Page
+- Explore Page.
+
+  ## Project Screenshots
+
+1. Home Page
+2. Menu Page
+3. Explore Page
 
 Figma Link:https://www.figma.com/make/ySCgZ46WG8te1gg4YusFRu/TastyBite-Food-Ordering-Redesign?t=akRPmkmXtLvbg0zo-1&preview-route=%2F%23menu
 
